@@ -1,2 +1,2 @@
 rub = 900
-print(rub / 90)
+print(f"{rub} RUB = {rub / 90:.2f} USD")
